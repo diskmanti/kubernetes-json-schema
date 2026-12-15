@@ -143,6 +143,12 @@ class CrdsConfig:
         raise Exception("no release found")
 
     def openapi2jsonschema(self) -> None:
+        needs_release = self.asset_name is not None or any("{version" in url for url in self.crds_urls)
+        if not needs_release:
+            for url in self.crds_urls:
+                openapi2jsonschema(url)
+            return
+
         release = self.get_release()
         if self.asset_name is not None:
             for asset in release.get_assets():

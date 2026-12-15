@@ -27,10 +27,10 @@
   "loki-operator": {
     "github_repository": "grafana-community/loki-operator",
     "urls": [
-      "https://github.com/grafana-community/loki-operator/blob/main/bundle/community/manifests/loki.grafana.com_alertingrules.yaml",
-      "https://github.com/grafana-community/loki-operator/blob/main/bundle/community/manifests/loki.grafana.com_lokistacks.yaml",
-      "https://github.com/grafana-community/loki-operator/blob/main/bundle/community/manifests/loki.grafana.com_recordingrules.yaml",
-      "https://github.com/grafana-community/loki-operator/blob/main/bundle/community/manifests/loki.grafana.com_rulerconfigs.yaml"
+      "https://raw.githubusercontent.com/grafana-community/loki-operator/main/bundle/community/manifests/loki.grafana.com_alertingrules.yaml",
+      "https://raw.githubusercontent.com/grafana-community/loki-operator/main/bundle/community/manifests/loki.grafana.com_lokistacks.yaml",
+      "https://raw.githubusercontent.com/grafana-community/loki-operator/main/bundle/community/manifests/loki.grafana.com_recordingrules.yaml",
+      "https://raw.githubusercontent.com/grafana-community/loki-operator/main/bundle/community/manifests/loki.grafana.com_rulerconfigs.yaml"
     ]
   },
   "olm": {
